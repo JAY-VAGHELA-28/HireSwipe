@@ -1,0 +1,168 @@
+.hs-wizard-wrapper {
+    min-height: calc(100vh - 80px);
+    padding: 2.5rem 1rem 4rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.hs-wizard-card {
+    width: 100%;
+    max-width: 680px;
+    background: var(--hs-card);
+    border: 1px solid var(--hs-border);
+    border-radius: 18px;
+    box-shadow: var(--hs-shadow-lg);
+    overflow: hidden;
+}
+
+.hs-wizard-header {
+    background-color: var(--hs-navy);
+    color: #fff;
+    padding: 1.5rem 2rem;
+}
+
+.hs-progress-track {
+    height: 7px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 0.85rem;
+}
+
+.hs-progress-fill {
+    height: 100%;
+    background: var(--hs-orange);
+    border-radius: 999px;
+    transition: width 0.3s ease;
+}
+
+.hs-wizard-body {
+    padding: 2.25rem 2rem;
+}
+
+.wizard-step {
+    display: none;
+    animation: fadeSlide 0.22s ease;
+}
+
+.wizard-step.active {
+    display: block;
+}
+
+@keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hs-step-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--hs-navy);
+    margin-bottom: 0.35rem;
+}
+
+.hs-step-subtitle {
+    color: var(--hs-muted);
+    font-size: 0.92rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Radio / Checkbox Option Tiles */
+.hs-option-tile {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.95rem 1.15rem;
+    border: 1.5px solid var(--hs-border);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+    background: #fff;
+}
+
+.hs-option-tile:hover {
+    border-color: var(--hs-navy);
+    background-color: #F8FAFC;
+}
+
+.hs-option-tile input:checked + span {
+    color: var(--hs-navy);
+    font-weight: 600;
+}
+
+.hs-option-tile:has(input:checked) {
+    border-color: var(--hs-orange);
+    background-color: #FFF7F2;
+}
+
+/* Map Picker */
+.hs-map-box {
+    height: 290px;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid var(--hs-border);
+    z-index: 1;
+}
+
+/* Upload Dropzone */
+.hs-dropzone {
+    border: 2px dashed #CBD5E1;
+    border-radius: 14px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    background: #F8FAFC;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.hs-dropzone:hover {
+    border-color: var(--hs-orange);
+    background: #FFF7F2;
+}
+
+.hs-preview-img {
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 2px solid var(--hs-border);
+}
+
+.hs-file-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    background: #EFF6FF;
+    color: var(--hs-navy);
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.hs-wizard-footer {
+    padding: 1.25rem 2rem;
+    border-top: 1px solid var(--hs-border);
+    background: #F8FAFC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Ticket / Certificate row */
+.hs-ticket-row {
+    background: #F8FAFC;
+    border: 1px solid var(--hs-border);
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+@media (max-width: 576px) {
+    .hs-wizard-header,
+    .hs-wizard-body,
+    .hs-wizard-footer {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+}
